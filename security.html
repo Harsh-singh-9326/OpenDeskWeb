@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security, Privacy &amp; Trust — OpenDesk Desktop Office Suite</title>
+  <meta name="description" content="OpenDesk security posture, privacy policy, Apache-2.0 license, code signing transparency, and SHA-256 release verification instructions.">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" href="assets/img/opendesk-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OpenDesk Home">
+        <img src="assets/img/opendesk-logo.png" alt="" width="28" height="28">
+        <span>OpenDesk</span>
+        <span class="brand-tag">Desktop</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#product">Product</a>
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="community.html">Community</a>
+        <a href="security.html" aria-current="page">Security</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"></button>
+        <a class="btn btn-primary btn-sm header-cta" href="download.html">Download</a>
+        <button class="icon-btn menu-toggle" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html">Product</a>
+      <a href="features.html">Features</a>
+      <a href="download.html">Download</a>
+      <a href="community.html">Community</a>
+      <a href="security.html" aria-current="page">Security</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-tight section-alt">
+      <div class="container">
+        <div class="eyebrow">Security &amp; Trust Center</div>
+        <h1>Verifiable, local-first security by design.</h1>
+        <p class="lead">OpenDesk is built transparently in the open. We document what protections exist today, how to verify every release binary, and what signing status applies — without overstated claims.</p>
+      </div>
+    </section>
+
+    <!-- Core Security & Privacy Principles -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-3" style="margin-bottom:32px;">
+          <div class="panel">
+            <h3 class="panel-title">Local-Only Document Processing</h3>
+            <p>Word, Excel, Presentation, PDF, and local OCR processing execute directly on your machine. Documents are never transmitted to third-party servers to open, edit, or export.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">BCrypt SHA-256 Verification</h3>
+            <p>Every downloaded office engine module and in-app desktop update is verified with Windows BCrypt SHA-256 checksums before extraction or replacement.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Hardened Loopback Host</h3>
+            <p>The native desktop host binds strictly to loopback (<code>127.0.0.1</code>), validates same-origin headers against CSRF/DNS rebinding, blocks writing executable file types via document APIs, and enforces atomic file writes.</p>
+          </div>
+        </div>
+
+        <div class="notice-box notice-warn">
+          <strong>Honest Code Signing &amp; Compliance Disclosure:</strong> OpenDesk is an open-source project and does <strong>not</strong> claim SOC 2, ISO 27001, or commercial EV Authenticode certification. Windows binaries built in CI or locally may be unsigned or signed with a self-signed certificate until accepted into a trusted open-source code signing program or Microsoft Store distribution. Always verify release downloads with SHA-256 checksums published on GitHub Releases.
+        </div>
+      </div>
+    </section>
+
+    <!-- Release Verification Instructions -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>How to Verify an OpenDesk Release</h2>
+          <p>Every official GitHub Release publishes a <code>SHA256SUMS.txt</code> manifest generated directly by GitHub Actions during the release build.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Windows (PowerShell)</h3>
+            <p style="margin-bottom:12px;">Download both the installer and <code>SHA256SUMS.txt</code> from <a href="download.html">Download Center</a> or GitHub Releases, then compare the output:</p>
+            <div class="code-block" style="margin-bottom:10px;">
+              <code id="sec-ps-1">Get-FileHash "$env:USERPROFILE\Downloads\OpenDesk-Setup.exe" -Algorithm SHA256</code>
+              <button class="btn btn-sm" type="button" data-copy-target="sec-ps-1">Copy</button>
+            </div>
+            <div class="code-block">
+              <code id="sec-ps-2">Get-Content "$env:USERPROFILE\Downloads\SHA256SUMS.txt"</code>
+              <button class="btn btn-sm" type="button" data-copy-target="sec-ps-2">Copy</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Linux / macOS</h3>
+            <p style="margin-bottom:12px;">Verify any downloaded package (such as the <code>.deb</code> package or portable archive) against the published checksum file:</p>
+            <div class="code-block">
+              <code id="sec-sh-1">sha256sum -c --ignore-missing SHA256SUMS.txt</code>
+              <button class="btn btn-sm" type="button" data-copy-target="sec-sh-1">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Project Legal & Policy Documents -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Official Policies &amp; Licensing Documents</h2>
+          <p>Direct links to the actual version-controlled policy files in the OpenDesk repository.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Purpose</th><th>Repository Link</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>LICENSE</strong></td>
+                <td>Apache License 2.0 terms governing OpenDesk source code and distribution</td>
+                <td><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/LICENSE" target="_blank" rel="noopener">View LICENSE</a></td>
+              </tr>
+              <tr>
+                <td><strong>SECURITY.md</strong></td>
+                <td>Vulnerability reporting policy and supported versions</td>
+                <td><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/SECURITY.md" target="_blank" rel="noopener">View SECURITY.md</a></td>
+              </tr>
+              <tr>
+                <td><strong>PRIVACY.md</strong></td>
+                <td>Zero-telemetry, offline-first data handling commitments</td>
+                <td><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/PRIVACY.md" target="_blank" rel="noopener">View PRIVACY.md</a></td>
+              </tr>
+              <tr>
+                <td><strong>CODE_SIGNING_POLICY.md</strong></td>
+                <td>Build provenance, signing policy, and SHA-256 verification standards</td>
+                <td><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/CODE_SIGNING_POLICY.md" target="_blank" rel="noopener">View CODE_SIGNING_POLICY.md</a></td>
+              </tr>
+              <tr>
+                <td><strong>THIRD_PARTY_LICENSES.md</strong></td>
+                <td>Attribution and open-source licenses for bundled components</td>
+                <td><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener">View THIRD_PARTY_LICENSES.md</a></td>
+              </tr>
+              <tr>
+                <td><strong>SECURITY_AND_PRIVACY.md</strong></td>
+                <td>Technical architecture notes for file safety, sandboxing, and loopback security</td>
+                <td><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/SECURITY_AND_PRIVACY.md" target="_blank" rel="noopener">View SECURITY_AND_PRIVACY.md</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>OpenDesk Project · Open-Source Desktop Office Suite (Apache-2.0)</span>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="download.html">Download</a>
+          <a href="community.html">Community</a>
+          <a href="about.html">About</a>
+          <a href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

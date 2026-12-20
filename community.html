@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community &amp; Contribute — OpenDesk Open-Source Office Suite</title>
+  <meta name="description" content="Contribute to OpenDesk: development setup, open issues, bug reporting, feature requests, pull request guidelines, extensions SDK, and code of conduct.">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" href="assets/img/opendesk-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OpenDesk Home">
+        <img src="assets/img/opendesk-logo.png" alt="" width="28" height="28">
+        <span>OpenDesk</span>
+        <span class="brand-tag">Desktop</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#product">Product</a>
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="community.html" aria-current="page">Community</a>
+        <a href="security.html">Security</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"></button>
+        <a class="btn btn-primary btn-sm header-cta" href="download.html">Download</a>
+        <button class="icon-btn menu-toggle" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html">Product</a>
+      <a href="features.html">Features</a>
+      <a href="download.html">Download</a>
+      <a href="community.html" aria-current="page">Community</a>
+      <a href="security.html">Security</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-tight section-alt">
+      <div class="container">
+        <div class="eyebrow">Open-Source Collaboration</div>
+        <h1>Contribute to OpenDesk</h1>
+        <p class="lead">OpenDesk is developed openly under the Apache-2.0 license. Whether you write C++, JavaScript, documentation, translations, or extensions, every contribution helps.</p>
+      </div>
+    </section>
+
+    <!-- Report Bugs & Request Features (Real GitHub Issue Links) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Issues, Bug Reports &amp; Feature Requests</h2>
+          <p>All bug reports and feature proposals are tracked transparently on GitHub Issues — no closed forms or black-box queues.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <h3 class="panel-title">Report a Bug</h3>
+            <p style="margin-bottom:16px;">Found a rendering issue, crash, or file-format problem? Include your OpenDesk version, Windows version, and diagnostic report (from Help → About &amp; Diagnostics).</p>
+            <a class="btn btn-primary btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/issues/new?labels=bug&amp;title=%5BBug%5D%20&amp;body=**OpenDesk%20Version%3A**%0A**OS%3A**%20Windows%2010%2F11%0A**Steps%20to%20Reproduce%3A**%0A1.%20%0A**Expected%20Behavior%3A**%0A**Actual%20Behavior%3A**" target="_blank" rel="noopener">Open Bug Report on GitHub</a>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Request a Feature</h3>
+            <p style="margin-bottom:16px;">Have an idea for Word, Excel, Presentation, PDF, or desktop integration? Submit a structured feature proposal directly to the issue tracker.</p>
+            <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/issues/new?labels=enhancement&amp;title=%5BFeature%20Request%5D%20&amp;body=**Problem%20or%20Workflow%3A**%0A**Proposed%20Solution%3A**%0A**Module%20(Word%2FExcel%2FSlides%2FPDF%2FShell)%3A**" target="_blank" rel="noopener">Submit Feature Request</a>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Good First Issues</h3>
+            <p style="margin-bottom:16px;">New to the codebase? Browse open issues, UI polish items, translation improvements, and starter tasks on GitHub.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22" target="_blank" rel="noopener">Good First Issues</a>
+              <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/issues" target="_blank" rel="noopener">All Open Issues</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Development Setup & PR Guidelines -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Local Development Setup</h3>
+            <p style="margin-bottom:14px;">OpenDesk's desktop host is written in C++17 (Win32 + Microsoft WebView2), packaged with NSIS, and tested with Node.js automated suites.</p>
+            <div class="spec-lbl" style="margin-bottom:6px;">1. Clone &amp; Run Automated Test Suite</div>
+            <div class="code-block" style="margin-bottom:14px;">
+              <code id="dev-clone-cmd">git clone https://github.com/Harsh-singh-9326/opendesk.git &amp;&amp; cd opendesk &amp;&amp; npm test</code>
+              <button class="btn btn-sm" type="button" data-copy-target="dev-clone-cmd">Copy</button>
+            </div>
+            <div class="spec-lbl" style="margin-bottom:6px;">2. Cross-Compile Windows Binary (Linux + MinGW-w64 + NSIS)</div>
+            <div class="code-block" style="margin-bottom:14px;">
+              <code id="dev-build-cmd">sudo apt-get install -y g++-mingw-w64-x86-64-win32 nsis &amp;&amp; makensis -V2 installer/windows/ArtOfficeOnlineSetup.nsi</code>
+              <button class="btn btn-sm" type="button" data-copy-target="dev-build-cmd">Copy</button>
+            </div>
+            <p style="font-size:13.5px;color:var(--muted);">Full build flags and CI steps are documented in <a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/DEVELOPER_DOCS.md" target="_blank" rel="noopener">docs/DEVELOPER_DOCS.md</a> and <a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/.github/workflows/ci.yml" target="_blank" rel="noopener">.github/workflows/ci.yml</a>.</p>
+          </div>
+
+          <div class="panel">
+            <h3>Pull Request &amp; Governance Guidelines</h3>
+            <ul class="check-list" style="margin-bottom:18px;">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Fork the repository, create a descriptive feature branch, and keep pull requests focused on a single concern.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Add or update automated tests in <code>tests/</code> and ensure all CI checks pass before requesting review.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Avoid adding dependencies unless strictly justified, and keep all contributions Apache-2.0 compatible.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Follow our community standards in the Code of Conduct across all issues, PRs, and discussions.</span></li>
+            </ul>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>
+              <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Code of Conduct</a>
+              <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/OpenDeskWeb" target="_blank" rel="noopener">Website Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Build Extensions -->
+    <section class="section">
+      <div class="container">
+        <div class="panel">
+          <div class="eyebrow">Extension Ecosystem</div>
+          <h3>Build &amp; Share OpenDesk Extensions</h3>
+          <p style="margin-bottom:16px;max-width:760px;">
+            OpenDesk includes an Extension SDK allowing developers to package custom tools as single <code>.odext.json</code> files. Users can sideload extensions offline directly inside OpenDesk (<strong>Plugins → Install Local Extension</strong>) or export a starter template from <strong>Plugins → Developer Studio</strong>.
+          </p>
+          <a class="btn btn-sm" href="features.html#extensions">Explore Extension Capabilities</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>OpenDesk Project · Open-Source Desktop Office Suite (Apache-2.0)</span>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="download.html">Download</a>
+          <a href="security.html">Security</a>
+          <a href="about.html">About</a>
+          <a href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

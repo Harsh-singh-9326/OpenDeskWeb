@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features — OpenDesk Desktop Office Suite</title>
+  <meta name="description" content="Explore OpenDesk desktop capabilities: Word documents, spreadsheets, presentations, offline PDF tools & OCR, Browse PC explorer, and the Extensions SDK.">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" href="assets/img/opendesk-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OpenDesk Home">
+        <img src="assets/img/opendesk-logo.png" alt="" width="28" height="28">
+        <span>OpenDesk</span>
+        <span class="brand-tag">Desktop</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#product">Product</a>
+        <a href="features.html" aria-current="page">Features</a>
+        <a href="download.html">Download</a>
+        <a href="community.html">Community</a>
+        <a href="security.html">Security</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"></button>
+        <a class="btn btn-primary btn-sm header-cta" href="download.html">Download</a>
+        <button class="icon-btn menu-toggle" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html">Product</a>
+      <a href="features.html" aria-current="page">Features</a>
+      <a href="download.html">Download</a>
+      <a href="community.html">Community</a>
+      <a href="security.html">Security</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-tight section-alt">
+      <div class="container">
+        <div class="eyebrow">Capabilities &amp; Modules</div>
+        <h1>Every core office workflow in one native desktop suite.</h1>
+        <p class="lead">Every capability listed below corresponds to implemented functionality in the OpenDesk desktop application — no placeholder features or web-only dependencies.</p>
+      </div>
+    </section>
+
+    <!-- Core Modules -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <article class="panel" id="word">
+            <div class="module-badge"><span class="mod-dot mod-word">W</span> OpenDesk Word</div>
+            <h3>Document Editing &amp; Layout</h3>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Rich text formatting, headings, styles, lists, tables, and embedded images</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Headers, footers, page margins, zoom controls, and live word count</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Comments, track changes, find &amp; replace, undo/redo, and PDF export</span></li>
+            </ul>
+            <div class="format-row"><span class="format-tag">.DOCX</span><span class="format-tag">.DOC</span><span class="format-tag">.ODT</span><span class="format-tag">.RTF</span><span class="format-tag">.TXT</span><span class="format-tag">.MD</span></div>
+          </article>
+
+          <article class="panel" id="excel">
+            <div class="module-badge"><span class="mod-dot mod-excel">X</span> OpenDesk Excel</div>
+            <h3>Spreadsheets &amp; Formulas</h3>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Formula bar with arithmetic, logical, lookup, and statistical functions</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Cell formatting, number formats, sorting, filtering, and row/column management</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Multi-sheet navigation, charts, pivot summaries, undo/redo, and XLSX/CSV I/O</span></li>
+            </ul>
+            <div class="format-row"><span class="format-tag">.XLSX</span><span class="format-tag">.XLS</span><span class="format-tag">.CSV</span><span class="format-tag">.TSV</span><span class="format-tag">.ODS</span></div>
+          </article>
+
+          <article class="panel" id="presentation">
+            <div class="module-badge"><span class="mod-dot mod-slides">P</span> OpenDesk Presentation</div>
+            <h3>Slides &amp; Presenter View</h3>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Slide thumbnail navigation, layouts, themes, shapes, and media placement</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Speaker notes and full-screen presentation mode for meetings</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Standards-based PPTX, ODP, vector SVG, and multi-page PDF export</span></li>
+            </ul>
+            <div class="format-row"><span class="format-tag">.PPTX</span><span class="format-tag">.PPT</span><span class="format-tag">.ODP</span><span class="format-tag">.PDF</span></div>
+          </article>
+
+          <article class="panel" id="pdf">
+            <div class="module-badge"><span class="mod-dot mod-pdf">PDF</span> OpenDesk PDF Studio</div>
+            <h3>Offline PDF Tools &amp; Local OCR</h3>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Fast PDF viewing with page navigation, zoom, search, print, and rotation</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Merge, split, reorder, compress, annotate, fill forms, and apply signatures</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>100% local OCR processing — sensitive PDFs never leave your device</span></li>
+            </ul>
+            <div class="format-row"><span class="format-tag">.PDF</span><span class="format-tag">Merge / Split</span><span class="format-tag">Offline OCR</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extensions & Developer SDK -->
+    <section class="section section-alt" id="extensions">
+      <div class="container">
+        <div class="module-row">
+          <div class="module-copy">
+            <div class="eyebrow">Extensibility</div>
+            <h2>Extensions Marketplace &amp; Developer Studio</h2>
+            <p style="color:var(--text-2);margin:0;">Extend OpenDesk with community and custom desktop plugins — similar in workflow to VS Code extensions.</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Built-in Marketplace with installable productivity utilities (Quick Notes, GST Calculator, Focus Timer, Accent Theme Studio, Text Analyzer, Review Checklist)</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Sideload local <code>.odext</code> / <code>.json</code> extension packages directly from disk</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Export a starter plugin kit or write and test custom commands in the built-in Developer Studio</span></li>
+            </ul>
+          </div>
+          <div class="app-window" style="box-shadow:var(--shadow-md);">
+            <div class="app-window-bar">
+              <span class="app-window-title">OpenDesk — Extensions &amp; Plugin Studio</span>
+              <span class="win-dots" aria-hidden="true"><span>&#x2013;</span><span>&#x25A1;</span><span>&#x2715;</span></span>
+            </div>
+            <img src="assets/img/screenshot-extensions.png" alt="OpenDesk Extensions Marketplace and Plugin Studio inside the desktop application" width="1366" height="800" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desktop Workflow & File Formats -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Desktop Integration</div>
+          <h2>Designed for native Windows workflows.</h2>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:40px;">
+          <div class="panel">
+            <h3 class="panel-title">Single-Window Tabbed Shell</h3>
+            <p>Open multiple Word, Excel, Presentation, and PDF documents as tabs inside one primary desktop window, with optional manual Side-by-Side Split View and right-click tab menus.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Native File Management</h3>
+            <p>Use the native Windows Open/Save dialogs, drag-and-drop from File Explorer, or the built-in Browse PC view with Rename, Duplicate, Pin, and safe Recycle Bin deletion.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Accessibility &amp; 22 Languages</h3>
+            <p>WCAG-aligned keyboard navigation, Light, Dark, and High-Contrast themes, workspace zoom (`Ctrl + +/-/0`), and 22 languages including Hindi, regional Indian languages, and RTL support.</p>
+          </div>
+        </div>
+
+        <h3 style="margin-bottom:12px;">Supported File Formats</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Module</th><th>File Extensions</th><th>Capabilities</th></tr></thead>
+            <tbody>
+              <tr><td><strong>OpenDesk Word</strong></td><td><code>.docx</code>, <code>.doc</code>, <code>.odt</code>, <code>.rtf</code>, <code>.txt</code>, <code>.md</code>, <code>.html</code></td><td>Open, edit, format, save locally, export PDF</td></tr>
+              <tr><td><strong>OpenDesk Excel</strong></td><td><code>.xlsx</code>, <code>.xls</code>, <code>.csv</code>, <code>.tsv</code>, <code>.ods</code></td><td>Open, formulas, sort/filter, save &amp; export</td></tr>
+              <tr><td><strong>OpenDesk Presentation</strong></td><td><code>.pptx</code>, <code>.ppt</code>, <code>.odp</code></td><td>Open, edit slides &amp; notes, present, export PDF/SVG</td></tr>
+              <tr><td><strong>OpenDesk PDF Studio</strong></td><td><code>.pdf</code></td><td>View, search, rotate, annotate, merge, split, compress, sign, local OCR</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>OpenDesk Project · Open-Source Desktop Office Suite (Apache-2.0)</span>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="download.html">Download</a>
+          <a href="community.html">Community</a>
+          <a href="security.html">Security</a>
+          <a href="about.html">About</a>
+          <a href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

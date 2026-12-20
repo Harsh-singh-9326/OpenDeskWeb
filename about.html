@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About OpenDesk — Open-Source Desktop Office Suite</title>
+  <meta name="description" content="Learn about OpenDesk's mission, native desktop architecture, open-source governance, and product roadmap.">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" href="assets/img/opendesk-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OpenDesk Home">
+        <img src="assets/img/opendesk-logo.png" alt="" width="28" height="28">
+        <span>OpenDesk</span>
+        <span class="brand-tag">Desktop</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#product">Product</a>
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="community.html">Community</a>
+        <a href="security.html">Security</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"></button>
+        <a class="btn btn-primary btn-sm header-cta" href="download.html">Download</a>
+        <button class="icon-btn menu-toggle" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html">Product</a>
+      <a href="features.html">Features</a>
+      <a href="download.html">Download</a>
+      <a href="community.html">Community</a>
+      <a href="security.html">Security</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-tight section-alt">
+      <div class="container">
+        <div class="eyebrow">About OpenDesk</div>
+        <h1>An open-source desktop office suite built for clarity and longevity.</h1>
+        <p class="lead">OpenDesk exists to provide a clean, dependable, offline-capable desktop alternative for working with documents, spreadsheets, presentations, and PDFs — without subscription walls or intrusive ads.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Architecture Overview</h3>
+            <p style="margin-bottom:12px;">OpenDesk prioritizes native desktop responsiveness and straightforward deployment:</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Native 64-bit Win32 Host:</strong> Written in C++17 with embedded Microsoft WebView2, single-instance mutex, native Windows shell dialogs, Recycle Bin integration, and in-app SHA-256 self-updater.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Offline Rust Document Modules:</strong> Word, Excel, Presentation, and PDF/OCR engines run locally on your workstation after one-time SHA-256 verified setup.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Open Extension System:</strong> Developers can build, package, and sideload extensions locally with a scoped JavaScript SDK.</span></li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Transparent Product Roadmap</h3>
+            <p style="margin-bottom:12px;">We communicate clearly about what is available today and what is scheduled for upcoming releases:</p>
+            <ul class="check-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Available Now (Windows x64):</strong> Word, Excel, Presentation, PDF Studio &amp; local OCR, Browse PC explorer, Extensions Marketplace &amp; Developer Studio, 22 languages, Light/Dark/High-Contrast themes.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Scheduled / Currently Locked:</strong> Automated Backup &amp; Point-in-Time Restore (intentionally locked in the desktop UI for a dedicated future release).</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Upcoming Distribution:</strong> Expanded Linux desktop packages, signed Microsoft Store MSIX distribution, and community extension directory.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel panel-muted" style="margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+          <div>
+            <h3 style="margin-bottom:4px;">Open-Source Repositories</h3>
+            <p>Explore the desktop suite source code, CI workflows, release artifacts, and website source on GitHub.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">OpenDesk Desktop Repo</a>
+            <a class="btn" href="https://github.com/Harsh-singh-9326/OpenDeskWeb" target="_blank" rel="noopener">OpenDeskWeb Repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>OpenDesk Project · Open-Source Desktop Office Suite (Apache-2.0)</span>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="download.html">Download</a>
+          <a href="community.html">Community</a>
+          <a href="security.html">Security</a>
+          <a href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

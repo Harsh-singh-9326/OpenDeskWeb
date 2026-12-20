@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harsh-singh-9326.github.io/OpenDeskWeb/sitemap.xml

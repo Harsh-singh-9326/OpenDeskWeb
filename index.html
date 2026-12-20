@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenDesk — Open-Source Desktop Office Suite for Documents, Spreadsheets, Presentations &amp; PDF</title>
+  <meta name="description" content="OpenDesk is an open-source desktop office suite bringing Word documents, spreadsheets, presentations, PDF tools, and extensions together in one fast, privacy-first desktop application.">
+  <meta property="og:title" content="OpenDesk — Open-Source Desktop Office Suite">
+  <meta property="og:description" content="Everything you need to get work done. Documents, spreadsheets, presentations, and PDF tools in one native open-source desktop application.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/screenshot-home-light.png">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" href="assets/img/opendesk-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OpenDesk Home">
+        <img src="assets/img/opendesk-logo.png" alt="" width="28" height="28">
+        <span>OpenDesk</span>
+        <span class="brand-tag">Desktop</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#product" aria-current="page">Product</a>
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="community.html">Community</a>
+        <a href="security.html">Security</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"></button>
+        <a class="btn btn-primary btn-sm header-cta" href="download.html">Download</a>
+        <button class="icon-btn menu-toggle" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html" aria-current="page">Product</a>
+      <a href="features.html">Features</a>
+      <a href="download.html">Download</a>
+      <a href="community.html">Community</a>
+      <a href="security.html">Security</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary" href="download.html" style="margin-top:8px;">Download for Windows</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="eyebrow">Open-Source Desktop Office Suite · Apache-2.0</div>
+          <h1>Everything you need to get work done.</h1>
+          <p class="lead">
+            OpenDesk brings document editing, spreadsheets, presentations, PDF tools, and desktop extensions together in one fast, offline-first Windows application — with no subscriptions, no ads, and no forced cloud sign-in.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" id="hero-download-btn" href="download.html">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download for Windows
+            </a>
+            <a class="btn btn-lg" href="features.html">Explore Features</a>
+          </div>
+          <div class="hero-meta" id="hero-release-meta">
+            <span>Fetching latest published release from GitHub Releases…</span>
+          </div>
+        </div>
+
+        <!-- Actual Desktop Application Screenshot inside Native Windows Frame -->
+        <div class="app-window">
+          <div class="app-window-bar">
+            <div class="app-window-title">
+              <img src="assets/img/opendesk-logo.png" alt="" width="15" height="15">
+              <span>OpenDesk Suite — Native Windows Desktop Application</span>
+            </div>
+            <div class="app-window-controls">
+              <div class="win-theme-switch" role="group" aria-label="Preview application theme">
+                <button type="button" class="active" data-shot-mode="light">Light UI</button>
+                <button type="button" data-shot-mode="dark">Dark UI</button>
+              </div>
+              <span class="win-dots" aria-hidden="true"><span>&#x2013;</span><span>&#x25A1;</span><span>&#x2715;</span></span>
+            </div>
+          </div>
+          <img id="hero-app-screenshot" src="assets/img/screenshot-home-light.png" alt="OpenDesk Suite desktop application home workspace running on Windows" width="1366" height="800">
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Overview: Verified Modules -->
+    <section class="section" id="product">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Unified Office Suite</div>
+          <h2>Four core office modules and desktop tools in a single window.</h2>
+          <p>Work across documents, workbooks, slide decks, and PDF files in tabs without launching separate programs or relying on a web browser.</p>
+        </div>
+
+        <div class="module-list">
+          <!-- 1. Word -->
+          <div class="module-row">
+            <div class="module-copy">
+              <div class="module-badge"><span class="mod-dot mod-word">W</span> OpenDesk Word</div>
+              <h3>Structured document editing for everyday writing and reports.</h3>
+              <p style="color:var(--text-2);margin:0;">Create, edit, and export formatted documents locally with an offline document engine built for standard office formats.</p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Paragraph styles, tables, embedded images, headers, and footers</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Comments, track changes, find and replace, undo/redo, and word count</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Page layout controls, zoom, built-in templates, and direct PDF export</span></li>
+              </ul>
+              <div class="format-row">
+                <span class="format-tag">.DOCX</span><span class="format-tag">.DOC</span><span class="format-tag">.ODT</span><span class="format-tag">.RTF</span><span class="format-tag">.TXT</span><span class="format-tag">.MD</span>
+              </div>
+            </div>
+            <div class="preview-box" aria-hidden="true">
+              <div class="preview-bar"><span>Annual-Architecture-Proposal.docx — OpenDesk Word</span><span>Saved locally</span></div>
+              <div class="preview-ribbon"><span>File</span><span>Home</span><span>Insert</span><span>Layout</span><span>Review</span><span>View</span></div>
+              <div class="preview-canvas">
+                <div class="sheet-doc">
+                  <div style="font-size:17px;font-weight:700;color:var(--text);">2027 Desktop Platform Architecture</div>
+                  <div style="font-size:12px;color:var(--muted);">Prepared by Engineering · Revision 3 · Track Changes Active</div>
+                  <p style="margin:0;">OpenDesk runs all document parsing, layout calculation, and export directly on the local workstation using verified offline binaries.</p>
+                  <table class="sheet-grid">
+                    <thead><tr><th>Component</th><th>Runtime</th><th>Network Required</th></tr></thead>
+                    <tbody>
+                      <tr><td>Desktop Shell</td><td>64-bit Win32 C++ + WebView2</td><td>No</td></tr>
+                      <tr><td>Document Engines</td><td>Compiled Offline Rust / WASM</td><td>No (after setup)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Excel -->
+          <div class="module-row reverse">
+            <div class="module-copy">
+              <div class="module-badge"><span class="mod-dot mod-excel">X</span> OpenDesk Excel</div>
+              <h3>Fast spreadsheets for budgets, models, and tabular data.</h3>
+              <p style="color:var(--text-2);margin:0;">Evaluate formulas, sort and filter large tables, and work across multi-sheet workbooks directly on your machine.</p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Formula bar supporting core arithmetic, logical, statistical, and lookup functions</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Cell formatting, sorting, filtering, row/column operations, and multi-sheet tabs</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Pivot summaries, charts, and clean XLSX, CSV, TSV, and ODS compatibility</span></li>
+              </ul>
+              <div class="format-row">
+                <span class="format-tag">.XLSX</span><span class="format-tag">.XLS</span><span class="format-tag">.CSV</span><span class="format-tag">.TSV</span><span class="format-tag">.ODS</span>
+              </div>
+            </div>
+            <div class="preview-box" aria-hidden="true">
+              <div class="preview-bar"><span>Q4-Financial-Model.xlsx — OpenDesk Excel</span><span>fx =SUM(B2:B5)</span></div>
+              <div class="preview-ribbon"><span>Home</span><span>Insert</span><span>Formulas</span><span>Data</span><span>View</span></div>
+              <div class="preview-canvas">
+                <table class="sheet-grid">
+                  <thead><tr><th style="width:36px;"></th><th>A · Department</th><th class="num">B · Q3</th><th class="num">C · Q4</th><th class="num">D · Variance</th></tr></thead>
+                  <tbody>
+                    <tr><th>1</th><td>Engineering</td><td class="num">142,000</td><td class="num">148,500</td><td class="num">+4.6%</td></tr>
+                    <tr><th>2</th><td>Infrastructure</td><td class="num">38,400</td><td class="num">36,900</td><td class="num">-3.9%</td></tr>
+                    <tr><th>3</th><td>Operations</td><td class="num">51,200</td><td class="num">52,000</td><td class="num">+1.6%</td></tr>
+                    <tr><th>4</th><td><strong>Total</strong></td><td class="num"><strong>231,600</strong></td><td class="num cell-active">237,400</td><td class="num"><strong>+2.5%</strong></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Presentation -->
+          <div class="module-row">
+            <div class="module-copy">
+              <div class="module-badge"><span class="mod-dot mod-slides">P</span> OpenDesk Presentation</div>
+              <h3>Clear slide decks built for meetings and reviews.</h3>
+              <p style="color:var(--text-2);margin:0;">Organize ideas into structured presentations with slide thumbnails, themes, speaker notes, and full-screen presentation mode.</p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Slide thumbnail sidebar for quick reordering, duplication, and management</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Layouts, themes, typography controls, vector shapes, and speaker notes</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Dedicated presentation view with PPTX, ODP, SVG, and PDF export</span></li>
+              </ul>
+              <div class="format-row">
+                <span class="format-tag">.PPTX</span><span class="format-tag">.PPT</span><span class="format-tag">.ODP</span><span class="format-tag">.PDF</span>
+              </div>
+            </div>
+            <div class="preview-box" aria-hidden="true">
+              <div class="preview-bar"><span>Product-Launch-2027.pptx — OpenDesk Presentation</span><span>Slide 1 of 3</span></div>
+              <div class="preview-ribbon"><span>Home</span><span>Insert</span><span>Design</span><span>Transitions</span><span>Slide Show</span></div>
+              <div class="preview-canvas">
+                <div class="slide-stage">
+                  <div class="slide-thumbs">
+                    <div class="slide-thumb active">1. Overview</div>
+                    <div class="slide-thumb">2. Roadmap</div>
+                    <div class="slide-thumb">3. Security</div>
+                  </div>
+                  <div class="slide-canvas">
+                    <div style="font-size:11px;font-weight:700;color:var(--slides);text-transform:uppercase;letter-spacing:0.04em;">Quarterly Review</div>
+                    <div style="font-size:20px;font-weight:700;color:var(--text);line-height:1.2;">Local-First Desktop Productivity</div>
+                    <div style="font-size:13px;color:var(--muted);">Unified Word, Excel, Slides &amp; PDF workflows with zero external data transfer.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. PDF & Desktop Workspace -->
+          <div class="module-row reverse">
+            <div class="module-copy">
+              <div class="module-badge"><span class="mod-dot mod-pdf">PDF</span> OpenDesk PDF Studio &amp; Desktop Tools</div>
+              <h3>Complete offline PDF handling, native Browse PC, and extensions.</h3>
+              <p style="color:var(--text-2);margin:0;">Inspect, merge, split, rotate, annotate, sign, and run OCR on PDF documents without uploading confidential files to online converters.</p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>PDF viewer with page navigation, zoom, search, rotation, merge, split, compress, sign, and local OCR</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Built-in Browse PC file explorer with Local vs. OneDrive Cloud-Only status indicators, rename, duplicate, and Recycle Bin safety</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg><span>Extensions Marketplace &amp; Developer SDK for installing or sideloading custom <code>.odext/.json</code> plugins</span></li>
+              </ul>
+              <div class="format-row">
+                <span class="format-tag">.PDF</span><span class="format-tag">Local OCR</span><span class="format-tag">.ODEXT Plugins</span>
+              </div>
+            </div>
+            <div class="app-window" style="box-shadow:var(--shadow-md);">
+              <div class="app-window-bar">
+                <span class="app-window-title">OpenDesk — Browse PC &amp; File Management</span>
+                <span class="win-dots" aria-hidden="true"><span>&#x2013;</span><span>&#x25A1;</span><span>&#x2715;</span></span>
+              </div>
+              <img src="assets/img/screenshot-browse.png" alt="OpenDesk built-in Browse PC desktop file explorer showing local folders and Office documents" width="1366" height="800" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why OpenDesk -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Why OpenDesk</div>
+          <h2>Built around desktop reliability, transparency, and respect for your data.</h2>
+          <p>Designed for individuals, students, and organizations that want a dependable desktop office suite without subscription lock-in.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="panel">
+            <h3 class="panel-title">True Desktop Experience</h3>
+            <p>Native 64-bit Win32 + WebView2 window with a single-instance tabbed workspace, real desktop menu bar, keyboard shortcuts, and Windows file associations.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Offline &amp; Privacy-First</h3>
+            <p>Your files stay on your computer. No mandatory account creation, no advertising banners, no hidden telemetry, and no cloud uploads required to open or save documents.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Open-Source (Apache-2.0)</h3>
+            <p>Source code, build workflows, release checksums, and security policies are published openly on GitHub so anyone can audit, verify, and contribute.</p>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Accessible &amp; Multilingual</h3>
+            <p>Light, dark, and high-contrast themes, keyboard navigation, workspace zoom, and 22 interface languages including Indian languages and RTL scripts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prominent Download Section -->
+    <section class="section">
+      <div class="container">
+        <div class="dl-hero-box">
+          <div>
+            <div class="eyebrow">Get OpenDesk</div>
+            <h2>Download OpenDesk for Windows</h2>
+            <p style="margin:0 0 20px;color:var(--text-2);font-size:15.5px;">
+              Free and open-source desktop office suite. Verified Windows installer packages are fetched directly from official GitHub Releases.
+            </p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a class="btn btn-primary btn-lg" id="band-download-btn" href="download.html">Download Windows Installer</a>
+              <a class="btn btn-lg" href="download.html">Checksums &amp; All Downloads</a>
+            </div>
+          </div>
+          <div class="dl-specs">
+            <div><div class="spec-lbl">Latest Version</div><div class="spec-val" id="band-release-version">Loading…</div></div>
+            <div><div class="spec-lbl">Installer Size</div><div class="spec-val" id="band-release-size">Loading…</div></div>
+            <div><div class="spec-lbl">Published</div><div class="spec-val" id="band-release-date">Loading…</div></div>
+            <div><div class="spec-lbl">Platform</div><div class="spec-val">Windows 10 / 11 (64-bit)</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Open-Source Community</div>
+          <h2>Shape the future of OpenDesk.</h2>
+          <p>OpenDesk is developed openly in the community. Help improve document compatibility, build extensions, report issues, or request features.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <h3 class="panel-title">Contribute Code &amp; Extensions</h3>
+            <p style="margin-bottom:16px;">Improve the C++ desktop shell, UI workflows, automated tests, or publish custom extensions using the OpenDesk Extension SDK.</p>
+            <a class="btn btn-sm" href="community.html">Contribution Guide</a>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Report Bugs &amp; Request Features</h3>
+            <p style="margin-bottom:16px;">Found an edge case with a file format or want a new capability? Open a structured issue directly on GitHub.</p>
+            <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk/issues/new" target="_blank" rel="noopener">Open GitHub Issue</a>
+          </div>
+          <div class="panel">
+            <h3 class="panel-title">Follow &amp; Star on GitHub</h3>
+            <p style="margin-bottom:16px;">Track releases, read changelogs, and support open-source desktop productivity by starring the OpenDesk repository.</p>
+            <a class="btn btn-sm" href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">Star on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" style="margin-bottom:12px;">
+            <img src="assets/img/opendesk-logo.png" alt="" width="24" height="24">
+            <span>OpenDesk</span>
+          </a>
+          <p style="margin:0;color:var(--muted);font-size:13.5px;max-width:290px;">
+            Open-source desktop office suite for Word, Excel, Presentation, PDF, and desktop extensions. Licensed under Apache-2.0.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="features.html#word">OpenDesk Word</a></li>
+            <li><a href="features.html#excel">OpenDesk Excel</a></li>
+            <li><a href="features.html#presentation">OpenDesk Presentation</a></li>
+            <li><a href="features.html#pdf">OpenDesk PDF Studio</a></li>
+            <li><a href="features.html#extensions">Extensions &amp; SDK</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Downloads</h4>
+          <ul>
+            <li><a href="download.html">Windows Installer</a></li>
+            <li><a href="download.html#verification">SHA-256 Verification</a></li>
+            <li><a href="download.html#requirements">System Requirements</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/releases" target="_blank" rel="noopener">GitHub Releases</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <ul>
+            <li><a href="community.html">How to Contribute</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/issues" target="_blank" rel="noopener">Open Issues</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing Guidelines</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Code of Conduct</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Security &amp; Legal</h4>
+          <ul>
+            <li><a href="security.html">Trust &amp; Security</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/SECURITY.md" target="_blank" rel="noopener">Security Policy</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/PRIVACY.md" target="_blank" rel="noopener">Privacy Policy</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/LICENSE" target="_blank" rel="noopener">Apache-2.0 License</a></li>
+            <li><a href="https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener">Third-Party Licenses</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>OpenDesk Project · Open-Source Desktop Office Suite (Apache-2.0)</span>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="https://github.com/Harsh-singh-9326/opendesk" target="_blank" rel="noopener">Desktop App Repo</a>
+          <a href="https://github.com/Harsh-singh-9326/OpenDeskWeb" target="_blank" rel="noopener">Website Repo</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/releases.js" defer></script>
+</body>
+</html>
