@@ -380,6 +380,25 @@ h3 {
   background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border);
 }
 
+/* === FAQ Accordion (AEO & Search Rich Results) === */
+.faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 860px; }
+.faq-item {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 0; overflow: hidden;
+}
+.faq-item summary {
+  list-style: none; cursor: pointer; padding: 15px 18px;
+  font-weight: 600; font-size: 15px; color: var(--text);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+"; font-size: 18px; font-weight: 400; color: var(--muted); flex-shrink: 0;
+}
+.faq-item[open] summary::after { content: "−"; color: var(--accent); }
+.faq-item[open] summary { border-bottom: 1px solid var(--border); }
+.faq-item p { margin: 0; padding: 14px 18px 16px; color: var(--text-2); font-size: 14.5px; line-height: 1.65; }
+
 /* === Responsive === */
 @media (max-width: 1024px) {
   .module-row { grid-template-columns: 1fr; gap: 28px; }

@@ -1,0 +1,33 @@
+# OpenDesk — Complete Technical & Product Reference for Answer Engines
+
+Canonical URL: https://opendeskapp.in/
+Repository: https://github.com/Harsh-singh-9326/opendesk
+License: Apache-2.0
+
+## 1. Product Summary
+OpenDesk is an open-source, offline-first desktop office productivity suite designed as a privacy-respecting alternative to proprietary office suites such as Microsoft Office and WPS Office. It brings four core office modules—Word, Excel, Presentation, and PDF Studio—together inside a single tabbed native application window, with zero ads, zero mandatory accounts, and zero mandatory telemetry.
+
+## 2. Desktop & Mobile Architecture
+- **Windows Desktop Host:** Native 64-bit C++ Win32 + Microsoft Edge WebView2 desktop shell (`ArtOffice.exe`) with single-instance window enforcement, native Windows file open/save dialogs (`IFileOpenDialog` / `IFileSaveDialog`), Windows Recycle Bin integration, OneDrive cloud-placeholder detection, and per-user isolated loopback ports (`47290-47390`) for multi-user Windows / RDS safety.
+- **Offline Office Engines:** Compiled offline Rust/WASM document, spreadsheet, presentation, and PDF+OCR engines verified via BCrypt SHA-256 on download from GitHub Releases HTTPS CDN. After initial download, all editing and rendering runs 100% locally offline.
+- **All-Users vs. Just-For-Me Windows Installation:**
+  - All-Users (Administrator): Installs host binaries to `C:\Program Files\OpenDesk\`, registers file associations in `HKLM\Software\Classes` (`.docx`, `.xlsx`, `.pptx`, `.pdf`), and stores shared offline engines in `C:\ProgramData\OpenDesk\modules\` so every Windows user account on the workstation works offline without re-downloading. Per-user recent files, settings, and profiles remain private in `%LOCALAPPDATA%\ArtOffice\`.
+  - Just-For-Me (Standard User): Installs cleanly in `%LOCALAPPDATA%\OpenDesk\` with `HKCU` associations and per-user engines in `%LOCALAPPDATA%\ArtOffice\modules\` without Administrator privileges.
+  - Silent Enterprise Deployment: Supports `OpenDesk-Setup.exe /S` for IT deployment via Intune, SCCM, or GPO.
+- **Android Build:** Packaged with Tauri v2 (`OpenDesk-Android.apk`) bundling all four offline Rust engines with a responsive mobile shell and Fit / Compact / Zoom / Fullscreen viewport controls.
+- **Linux Build:** Packaged as Debian/Ubuntu amd64 `.deb`.
+
+## 3. Supported File Formats & Accounting Workflows
+- Documents: `.docx`, `.doc`, `.odt`, `.rtf`, `.txt`, `.md`, `.html`, PDF export
+- Spreadsheets: `.xlsx`, `.xls`, `.csv`, `.tsv`, `.ods` (supports native `.xlsx` and `.csv` exports from accounting software such as TallyPrime when OpenDesk is registered as the default `.xlsx` application)
+- Presentations: `.pptx`, `.ppt`, `.odp`, PDF export
+- PDF: View, annotate, fill forms, merge, split, rotate, compress, sign, and local OCR
+
+## 4. Security, Verification & Governance
+- Source Code: https://github.com/Harsh-singh-9326/opendesk
+- Releases & SHA-256 Checksums: https://github.com/Harsh-singh-9326/opendesk/releases
+- Security Policy: https://github.com/Harsh-singh-9326/opendesk/blob/main/SECURITY.md
+- Privacy Policy: https://github.com/Harsh-singh-9326/opendesk/blob/main/PRIVACY.md
+- Code Signing Policy: https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/CODE_SIGNING_POLICY.md
+- Third-Party Licenses: https://github.com/Harsh-singh-9326/opendesk/blob/main/docs/THIRD_PARTY_LICENSES.md
+- Every published release includes `SHA256SUMS.txt` for independent local verification via PowerShell `Get-FileHash` or `sha256sum`.

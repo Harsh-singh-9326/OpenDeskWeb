@@ -1,0 +1,27 @@
+# OpenDesk
+
+> OpenDesk is a free, open-source (Apache-2.0), offline-first desktop office suite for Windows, Android, and Linux that unifies Word documents, Excel spreadsheets, Presentations, PDF tools with local OCR, and a developer Extensions SDK in one native tabbed application.
+
+## Official Links
+- Website: https://opendeskapp.in/
+- Download Center (OS Auto-Detection): https://opendeskapp.in/download.html
+- Features Overview: https://opendeskapp.in/features.html
+- Security, Privacy & Licensing: https://opendeskapp.in/security.html
+- Community & Contributing: https://opendeskapp.in/community.html
+- About OpenDesk: https://opendeskapp.in/about.html
+- Source Code (Desktop & Mobile App): https://github.com/Harsh-singh-9326/opendesk
+- Official Releases & Checksums: https://github.com/Harsh-singh-9326/opendesk/releases
+- Full Technical Context: https://opendeskapp.in/llms-full.txt
+
+## Key Facts
+- License: Apache-2.0 (free and open source)
+- Pricing: Free ($0, no subscriptions, no ads, no mandatory sign-in)
+- Privacy: Offline-first local storage; zero mandatory telemetry
+- Platforms: Windows 10/11 (64-bit EXE installer, MSIX, Portable ZIP), Android (ARM64 APK), Linux (Debian/Ubuntu amd64 .deb)
+- Core Modules:
+  - OpenDesk Word: DOCX, ODT, RTF, TXT editing and PDF export
+  - OpenDesk Excel: XLSX, XLS, CSV, ODS spreadsheets with 500+ Excel formulas, PivotTables, Charts, and compatibility with TallyPrime native .xlsx/.csv exports
+  - OpenDesk Presentation: PPTX, ODP slide editing, themes, transitions, Presenter View, and PDF export
+  - OpenDesk PDF Studio: High-DPI PDF viewer, merge, split, rotate, digital signature, forms, and local offline OCR
+  - Extensions & Plugin Studio: VS Code-style extension marketplace, local .odext/.json sideloading, and JavaScript Developer Studio SDK
+- Enterprise Windows Deployment: Supports All-Users installation (Program Files + shared C:\ProgramData\OpenDesk\modules offline engine store), Just-For-Me standard user installs, silent /S deployment, and per-session isolated loopback ports for RDS/Fast User Switching.

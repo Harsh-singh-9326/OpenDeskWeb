@@ -1,0 +1,16 @@
+{
+  "name": "OpenDesk — Open-Source Desktop Office Suite",
+  "short_name": "OpenDesk",
+  "description": "Free, open-source, offline-first desktop office suite for Word, Excel, Presentation, and PDF.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#153e6f",
+  "icons": [
+    {
+      "src": "/assets/img/opendesk-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
