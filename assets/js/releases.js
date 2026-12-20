@@ -136,8 +136,12 @@
       return;
     }
 
+    const INTERNAL_ASSETS = new Set([
+      'word.zip', 'grid.zip', 'deck.zip', 'pdf.zip',
+      'version.json', 'webview2loader.dll', 'index.html', 'opendesk-logo.png', 'favicon.ico'
+    ]);
     const installerHash = installer ? sumInfo.hashes[installer.name] : null;
-    const otherAssets = (latest.assets || []).filter((a) => !installer || a.name !== installer.name);
+    const otherAssets = (latest.assets || []).filter((a) => (!installer || a.name !== installer.name) && !INTERNAL_ASSETS.has(a.name.toLowerCase()));
     const prevReleases = releases.filter((r) => r.id !== latest.id);
 
     root.innerHTML = `
